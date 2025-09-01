@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Simon — Paso 1</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <div class="header">
+      <div>
+        <div class="title">Simon (Paso 1)</div>
+        <div class="muted">Base UI + detección de clicks</div>
+      </div>
+      <div class="stats">
+        <div class="chip">Nivel: <span id="level">0</span></div>
+        <div class="chip">Récord: <span id="best">0</span></div>
+      </div>
+    </div>
+
+    <div class="board" id="board">
+      <button class="pad green" data-color="green" aria-label="verde"></button>
+      <button class="pad red" data-color="red" aria-label="rojo"></button>
+      <button class="pad yellow" data-color="yellow" aria-label="amarillo"></button>
+      <button class="pad blue" data-color="blue" aria-label="azul"></button>
+    </div>
+
+    <div class="controls">
+      <button id="start" class="btn">Iniciar</button>
+      <span class="muted" id="hint">Hacé click en un color para probar.</span>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

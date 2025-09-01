@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Juego de Memoria — 12 Botones</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <div class="header">
+      <div>
+        <div class="title">Juego de Memoria</div>
+        <div class="muted">12 botones con modal final</div>
+      </div>
+      <div class="stats">
+        <div class="chip">Nivel: <span id="level">0</span></div>
+        <div class="chip">Récord: <span id="best">0</span></div>
+      </div>
+    </div>
+
+    <div class="board" id="board">
+      <!-- 12 botones -->
+      <button class="pad" data-id="0"></button>
+      <button class="pad" data-id="1"></button>
+      <button class="pad" data-id="2"></button>
+      <button class="pad" data-id="3"></button>
+      <button class="pad" data-id="4"></button>
+      <button class="pad" data-id="5"></button>
+      <button class="pad" data-id="6"></button>
+      <button class="pad" data-id="7"></button>
+      <button class="pad" data-id="8"></button>
+      <button class="pad" data-id="9"></button>
+      <button class="pad" data-id="10"></button>
+      <button class="pad" data-id="11"></button>
+    </div>
+
+    <div class="controls">
+      <button id="start" class="btn">Iniciar</button>
+      <span class="muted" id="hint">Tocá iniciar para comenzar.</span>
+    </div>
+  </div>
+
+  <!-- Modal final -->
+  <div id="modal" class="modal">
+    <div class="modal-content">
+      <h2 id="modal-message"></h2>
+      <button id="modal-close">Cerrar</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+
+

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Juego de Memoria — Paso 2</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <div class="header">
+      <div>
+        <div class="title">Juego de Memoria</div>
+        <div class="muted">Secuencia de botones horizontales</div>
+      </div>
+      <div class="stats">
+        <div class="chip">Nivel: <span id="level">0</span></div>
+        <div class="chip">Récord: <span id="best">0</span></div>
+      </div>
+    </div>
+
+    <div class="board" id="board">
+      <!-- 6 botones para este ejemplo -->
+      <button class="pad" data-id="0"></button>
+      <button class="pad" data-id="1"></button>
+      <button class="pad" data-id="2"></button>
+      <button class="pad" data-id="3"></button>
+      <button class="pad" data-id="4"></button>
+      <button class="pad" data-id="5"></button>
+    </div>
+
+    <div class="controls">
+      <button id="start" class="btn">Iniciar</button>
+      <span class="muted" id="hint">Tocá iniciar para comenzar.</span>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
